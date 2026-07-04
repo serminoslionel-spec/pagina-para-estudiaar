@@ -1,0 +1,131 @@
+/* Se aplica a toda la página web */
+body {
+    /* Define la tipografía; si no encuentra Arial, usa Helvetica o la predeterminada del sistema */
+    font-family: Arial, Helvetica, sans-serif;
+    /* Color de fondo de la pantalla (un gris casi negro muy elegante) */
+    background-color: #121212;
+    /* Altura de línea para que los textos largos tengan buen espacio vertical y se lean bien */
+    line-height: 1.6;
+}
+
+/* Barra superior que contiene el logo, título y menú */
+header {
+    /* Color de fondo completamente negro */
+    background-color: #000000;
+    /* Color del texto en blanco */
+    color: #ffffff;
+    /* Redondea las esquinas de la barra superior */
+    border-radius: 11px;
+    /* Espacio interno entre el borde del header y su contenido */
+    padding: 15px;
+    /* Activamos Flexbox para ordenar sus elementos hijos de forma flexible */
+    display: flex;
+    /* Alineación y centrado vertical de todos los elementos dentro del header */
+    align-items: center;
+    /* Distribuye el espacio para que el logo quede a la izquierda y el menú a la derecha */
+    justify-content: space-between;
+    /* Hace que la barra se quede fija arriba cuando el usuario baja en la página */
+    position: sticky;
+    /* Indica que se quede congelado justo al llegar al borde superior */
+    top: 0;
+    /* Asegura que el menú siempre quede por encima de las fotos o textos al hacer scroll */
+    z-index: 1000;
+}
+
+/* Menú de navegación (se identifica con '#' por ser un ID único) */
+#barra-navegacion {
+    /* Activa Flexbox para poner los elementos de la lista en fila horizontal */
+    display: flex;
+    /* Separa los botones del menú por 20 píxeles entre sí */
+    gap: 20px;
+    /* Quita los puntos negros o viñetas que traen las listas por defecto */
+    list-style: none;
+}
+
+/* Título principal de la página */
+h1 {
+    /* Aplica un color amarillo brillante (Gold) al nombre del artista */
+    color: #FFD700;
+}
+
+/* Subtítulos de cada sección */
+h3 {
+    /* Aplica un tono dorado metálico para los títulos de biografía, carrera, etc. */
+    color: #D4AF37;
+}
+
+/* Contenedor principal que envuelve las secciones de información */
+main {
+    /* Margen exterior del lado izquierdo para que el contenido no pegue al borde de la pantalla */
+    margin-left: 100px; 
+    /* Margen exterior del lado derecho para centrar el bloque de lectura */
+    margin-right: 100px;
+}
+
+/* Bloques individuales de Biografía, Carrera y Logros */
+section {
+    /* Fondo negro para resaltar el texto sobre el fondo gris oscuro del body */
+    background-color: #000000;
+    /* Texto interior de color blanco */
+    color: #ffffff;
+    /* Espacio interno de separación del lado izquierdo */
+    padding-left: 20px;
+    /* Espacio interno de separación del lado derecho */
+    padding-right: 20px;
+    /* Bordes redondeados en las esquinas de cada bloque */
+    border-radius: 10px; 
+}
+
+/* Contenedor de las fotos (se identifica con '#' por su ID único) */
+#galeria {
+    /* Activa el sistema de diseño Grid (cuadrícula) */
+    display: grid;
+    /* Divide la galería en 2 columnas iguales que ocupan una fracción del espacio disponible cada una */
+    grid-template-columns: repeat(2, 1fr);
+    /* Genera espacio de separación vertical y horizontal entre las fotos */
+    gap: 25px; 
+    /* Separa la cuadrícula de fotos del título de arriba */
+    margin-top: 20px;
+}
+
+/* Fotos que están dentro de la galería (se identifica con un '.' por ser una clase) */
+.imagen-galeria {
+    /* Reduce el tamaño de las imágenes al 60% del ancho de su columna para que no se desborden */
+    width: 60%;
+}
+
+/* Enlaces del menú de navegación (se identifica con '.' por su clase) */
+.texto-lista {
+    /* Color blanco inicial para las letras */
+    color: #ffffff;
+    /* Quitamos el subrayado azul clásico que traen todos los enlaces por defecto */
+    text-decoration: none;
+    /* Aplica tipografía en negrita para resaltar los botones */
+    font-weight: bold;
+    /* Suaviza el cambio de color al pasar el cursor; tarda 0.3 segundos en transformarse */
+    transition: color 0.3s; 
+}
+
+/* Estado especial de los enlaces cuando el cursor del mouse se posiciona arriba */
+.texto-lista:hover { 
+    /* Cambia el color de la palabra al dorado de Michael Jackson al pasar el mouse */
+    color: #D4AF37;
+    /* Agranda sutilmente el tamaño de la letra para simular un efecto de botón presionado */
+    font-size: 17px;
+}
+
+/* Pie de página ubicado al final de la web */
+footer {
+    /* Fondo negro a tono con el header y las secciones */
+    background-color: #000000;
+    /* Color de texto blanco para los créditos y redes */
+    color: #ffffff;
+    /* Redondeado sutil en las esquinas del pie de página */
+    border-radius: 5px;
+    /* Separa el footer de la galería de imágenes de arriba */
+    margin-top: 50px;
+    /* Espacio interno vertical mínimo para darle estructura */
+    padding: 0.5px;
+    /* Desplaza el texto interno hacia la derecha para que no toque el borde izquierdo */
+    padding-left: 20px;
+}

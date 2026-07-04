@@ -1,0 +1,125 @@
+<!-- Define que este documento es un archivo HTML5 moderno -->
+<!DOCTYPE html> 
+
+<!-- Etiqueta raíz que envuelve todo el contenido; define el idioma de la página como español -->
+<html lang="es"> 
+
+<!-- Contenedor de la configuración de la página (metadatos, enlaces a estilos, títulos) -->
+<head> 
+    <!-- Configura la codificación de caracteres para permitir tildes y la letra Ñ -->
+    <meta charset="UTF-8"> 
+    
+    <!-- Hace que la página sea adaptable (responsive) y se vea bien en celulares -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    
+    <!-- Define el título que aparece en la pestaña del navegador -->
+    <title>Michael Jackson</title> 
+    
+    <!-- Vincula la imagen pequeña (icono) que se muestra en la pestaña del navegador -->
+    <link rel="shortcut icon" href="img/images.jpeg" type="image/x-icon"> 
+    
+    <!-- Conecta el archivo CSS externo que le da los estilos visuales a la página -->
+    <link rel="stylesheet" href="css/style.css"> 
+    
+    <!-- Enlace para cargar los iconos de la librería Font Awesome externamente -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" /> 
+</head> 
+
+<!-- Contenedor principal de todo el contenido visible de la página web -->
+<body> 
+    
+    <!-- Encabezado del sitio web, suele contener el logo y el título principal -->
+    <header> 
+        <!-- El atributo 'src' busca la imagen del logo en la carpeta local, y 'width' limita su ancho a 250px -->
+        <img src="img/logom (1).jpg" alt="Jackson-logo" width="250px"> 
+        
+        <!-- Título principal de nivel 1 (el más importante de la página) -->
+        <h1>Michael Jackson</h1> 
+        
+        <!-- Contenedor de navegación que agrupa los enlaces del menú -->
+        <nav>
+            <!-- Lista desordenada para organizar los botones de navegación -->
+            <ul id="barra-navegacion"> 
+                <!-- CLASE 'texto-lista': Se repite en cada enlace para aplicarles a todos el mismo estilo de fuente, color y quitar el subrayado en CSS -->
+                <!-- Atributo 'href="#id"': Crea un enlace interno tipo "ancla" que desplaza la pantalla automáticamente hasta la sección con ese ID -->
+                <li><a class="texto-lista" href="#biografia">Biografia</a></li> 
+                <li><a class="texto-lista" href="#carrera">Carrera</a></li> 
+                <li><a class="texto-lista" href="#logros">Logros</a></li> 
+                <li><a class="texto-lista" href="#galeria">Galeria</a></li> 
+            </ul> 
+        </nav> 
+    </header> 
+
+    <!-- Contenido principal y central de la página (excluye cabecera y pie de página) -->
+    <main> 
+        
+        <!-- Sección destinada a la Biografía del artista -->
+        <section id="biografia"> 
+            <!-- Título de nivel 3 para identificar la sección -->
+            <h3>Biografia</h3> 
+            <!-- Párrafos de texto con la información biográfica -->
+            <p>Michael Jackson (1958-2009) fue un cantante, compositor y bailarín estadounidense conocido mundialmente como el «Rey del Pop». Comenzó su carrera artística en la infancia con el grupo familiar The Jackson 5, pero alcanzó el estrellato global como solista en la década de 1980.</p> 
+            <p>Su álbum Thriller (1982) se convirtió en el más vendido de la historia, transformando la industria musical gracias a sus innovadores videoclips y a pasos de baile icónicos como el Moonwalk. A lo largo de su vida, combinó su éxito comercial con una faceta de filántropo, apoyando causas globales con canciones como We Are the World. Sin embargo, su carrera también estuvo marcada por una intensa polémica mediática sobre su vida privada, cirugías y batallas legales. Falleció repentinamente a los 50 años a causa de una intoxicación médica.</p> 
+        </section> 
+
+        <!-- Sección destinada a la Carrera musical -->
+        <section id="carrera"> 
+            <h3>Carrera</h3> 
+            <p>La carrera de Michael Jackson comenzó en su infancia liderando The Jackson 5, logrando éxitos mundiales inmediatos como I Want You Back. En 1979 consolidó su madurez musical como solista con el disco Off the Wall de la mano del productor Quincy Jones.El punto más alto de su carrera llegó con Thriller (1982), el álbum más vendido de la historia, con el que rompió barreras raciales en MTV y popularizó el baile Moonwalk.</p> 
+            <p>Durante los años siguientes mantuvo su dominio global con los discos Bad (1987) y Dangerous (1991), este último recordado por su masivo e histórico espectáculo de medio tiempo en el Super Bowl de 1993.En sus últimas etapas lanzó HIStory (1995) e Invincible (2001), enfocados en superproducciones y canciones de protesta social. Su carrera concluyó abruptamente en 2009 mientras preparaba This Is It, una serie de 50 conciertos de regreso en Londres cuyas entradas se habían agotado en horas.</p> 
+        </section> 
+
+        <!-- Sección destinada a los Logros y récords -->
+        <!-- ID 'logros': Identificador único para el posicionamiento del menú y personalización en la hoja de estilos -->
+        <section id="logros"> 
+            <h3>Logros</h3> 
+            <p>Michael Jackson consolidó una de las carreras más laureadas de la historia de la música popular, liderada por su álbum Thriller de 1982, el cual se mantiene como el disco más vendido de todos los tiempos con más de 70 millones de copias. A lo largo de cinco décadas consecutivas logró posicionar éxitos en el Top 10 de Billboard y fue el primer artista en colocar cinco sencillos de un mismo álbum, Bad, en el número uno en Estados Unidos. Su vitrina de premios incluye 13 Premios Grammy, registrando el récord de ganar ocho de ellos en una sola noche de 1984, además de haber sido nombrado Artista del Siglo por los American Music Awards e ingresado por partida doble al Salón de la Fama del Rock and Roll.</p> 
+            <p>Más allá de las cifras, Jackson revolucionó la cultura pop al transformar los videos musicales en cortometrajes cinematográficos que rompieron barreras raciales en MTV, patentó los zapatos especiales que hacían posible la famosa inclinación antigravedad de Smooth Criminal y redefinió el espectáculo masivo al inaugurar la era de los megashows en el medio tiempo del Super Bowl de 1993. Asimismo, su impacto se extendió al ámbito humanitario, ingresando al Libro Guinness como el artista pop más filántropo de la historia por financiar y apoyar activamente a más de 39 organizaciones benéficas en todo el mundo.</p> 
+        </section> 
+
+        <!-- Sección destinada a la Galería de imágenes -->
+        <section id="galeria"> 
+            <h3>Galeria</h3> 
+            <!-- Inserta un salto de línea vertical para separar el título de las fotos -->
+            <br> 
+            <!-- Imágenes de la galería con sus respectivas rutas, clases CSS y textos alternativos (alt) -->
+            <!-- CLASE 'imagen-galeria': Se aplica a todas las imágenes por igual. En CSS permite darles el mismo tamaño (ej. width: 250px), bordes redondeados o efectos visuales cuando pasás el mouse por encima -->
+            <!-- Atributo 'src': Dirección de la foto en tu carpeta de imágenes -->
+            <!-- Atributo 'alt': Texto alternativo obligatorio que describe la imagen si no carga o para lectores de pantalla de personas con discapacidad visual -->
+            <img class="imagen-galeria" src="img/descarga.jpg" alt="Michael-Jackson-Cancion-Bad"> 
+            <img class="imagen-galeria" src="img/descarga (5).jpg" alt="Michael-Jackson-Cancion-Beat-it"> 
+            <img class="imagen-galeria" src="img/descarga (3).jpg" alt="Michael-Jackson-Cancion-Billie-Jean"> 
+            <img class="imagen-galeria" src="img/descarga (6).jpg" alt="Michael-Jackson-Cancion-Thriller"> 
+        </section> 
+    </main> 
+
+    <!-- Pie de página que contiene redes sociales y los créditos del creador -->
+    <footer> 
+        <p>Redes sociales de Michael Jackson:</p> 
+        
+        <!-- Enlaces externos a redes sociales que envuelven a los iconos de Font Awesome -->
+        <!-- Atributo 'href': Dirección URL externa que abre el perfil oficial del artista al hacer clic -->
+        <a href="https://www.facebook.com/michaeljackson/?locale=es_LA"> 
+            <!-- Icono de Facebook -->
+            <!-- CLASE 'fa-brands fa-square-facebook': Clases de Font Awesome que transforman esta etiqueta en el logotipo de Facebook mediante CSS externo -->
+            <i class="fa-brands fa-square-facebook"></i> 
+        </a> 
+        <a href="https://www.instagram.com/michaeljackson/reels/?hl=es"> 
+            <!-- Icono de Instagram -->
+            <i class="fa-brands fa-square-instagram"></i> 
+        </a> 
+        <a href="https://www.youtube.com/channel/UC5OrDvL9DscpcAstz7JnQGA"> 
+            <!-- Icono de YouTube -->
+            <i class="fa-brands fa-youtube"></i> 
+        </a> 
+        <a href="https://x.com/michaeljackson"> 
+            <!-- Icono de X (Twitter) -->
+            <i class="fa-brands fa-x-twitter"></i> 
+        </a> 
+        
+        <!-- Crédito final con el nombre del autor y curso -->
+        <p>Pagina creada por Lionel Sermiños - 5to B IPP</p> 
+    </footer> 
+    
+</body> 
+</html>
